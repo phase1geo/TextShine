@@ -75,6 +75,7 @@
     <url type="homepage">https://github.com/phase1geo/TextShine</url>
     <url type="bugtracker">https://github.com/phase1geo/TextShine/issues</url>
     <url type="help">https://github.com/phase1geo/TextShine/wiki</url>
+    <url type="donation">https://github.com/sponsors/phase1geo/</url>
     <update_contact>phase1geo@gmail.com</update_contact>
     <custom>
       <value key="x-appcenter-color-primary">#fff394</value>
