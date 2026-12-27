@@ -44,6 +44,8 @@ public class CaseUpper : TextFunction {
       orig = string.joinv( " ", parts );
     } else if( CaseSnake.is_snake_case( original, out parts ) ) {
       orig = string.joinv( " ", parts );
+    } else if( CaseKebab.is_kebab_case( original, out parts ) ) {
+      orig = string.joinv( " ", parts );
     }
     return( orig.up() );
   }

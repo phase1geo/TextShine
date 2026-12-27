@@ -47,6 +47,8 @@ public class CaseSnake : TextFunction {
     string orig = original.down();
     if( CaseCamel.is_camel_case( original, out parts ) ) {
       orig = string.joinv( " ", parts ).down();
+    } else if( CaseKebab.is_kebab_case( original, out parts ) ) {
+      orig = string.joinv( " ", parts );
     }
     return( orig.replace( " ", "_" ) );
   }

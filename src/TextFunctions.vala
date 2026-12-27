@@ -95,6 +95,7 @@ public class TextFunctions {
     add_function( "case", new CaseTitle() );
     add_function( "case", new CaseCamel() );
     add_function( "case", new CaseSnake() );
+    add_function( "case", new CaseKebab() );
     add_function( "case", new CaseRandom() );
 
     // Category - insert

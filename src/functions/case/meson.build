@@ -1,6 +1,7 @@
 sources += files(
 
     'CaseCamel.vala',
+    'CaseKebab.vala',
     'CaseLower.vala',
     'CaseRandom.vala',
     'CaseSentence.vala',

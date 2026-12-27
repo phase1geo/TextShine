@@ -47,6 +47,8 @@ public class CaseCamel : TextFunction {
     string   orig = original.down();
     if( CaseSnake.is_snake_case( original, out parts ) ) {
       orig = string.joinv( " ", parts );
+    } else if( CaseKebab.is_kebab_case( original, out parts ) ) {
+      orig = string.joinv( " ", parts );
     }
     MatchInfo matches;
     while( _re.match( orig, 0, out matches ) ) {
@@ -68,6 +70,9 @@ public class CaseCamel : TextFunction {
     var last_lower = false;
     for( int i=0; i<text.char_count(); i++ ) {
       var c     = text.get( text.index_of_nth_char( i ) );
+      if( c.isspace() ) {
+        return( false );
+      }
       var alnum = c.isalnum();
       if( alnum && last_lower && c.isupper() ) {
         arr.append_val( str );
