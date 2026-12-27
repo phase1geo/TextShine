@@ -21,14 +21,16 @@
 
 public class CaseKebab : TextFunction {
 
-  private static Regex _is;
+  private static Regex _isl;
+  private static Regex _isu;
 
   //-------------------------------------------------------------
   // Constructor
   public CaseKebab( bool custom = false ) {
     base( "case-kebab", custom );
     try {
-      _is = new Regex( """^(\p{Ll}|-)+$""" );
+      _isl = new Regex( """^(\p{Ll}|-)+$""" );
+      _isu = new Regex( """^(\p{Lu}|-)+$""" );
     } catch( RegexError e ) {}
   }
 
@@ -59,7 +61,7 @@ public class CaseKebab : TextFunction {
   // broken into its parts and returned for further processing.
   public static bool is_kebab_case( string text, out string[] parts ) {
     parts = {};
-    if( _is.match( text ) ) {
+    if( _isl.match( text ) || _isu.match( text ) ) {
       parts = text.down().split( "-" );
       return( true );
     }

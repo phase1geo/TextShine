@@ -21,14 +21,16 @@
 
 public class CaseSnake : TextFunction {
 
-  private static Regex _is;
+  private static Regex _isl;
+  private static Regex _isu;
 
   //-------------------------------------------------------------
   // Constructor
   public CaseSnake( bool custom = false ) {
     base( "case-snake", custom );
     try {
-      _is = new Regex( """^(\p{Ll}|_)+$""" );
+      _isl = new Regex( """^(\p{Ll}|_)+$""" );
+      _isu = new Regex( """^(\p{Lu}|_)+$""" );
     } catch( RegexError e ) {}
   }
 
@@ -59,7 +61,7 @@ public class CaseSnake : TextFunction {
   // broken into its parts and returned for further processing.
   public static bool is_snake_case( string text, out string[] parts ) {
     parts = {};
-    if( _is.match( text ) ) {
+    if( _isl.match( text ) || _isu.match( text ) ) {
       parts = text.down().split( "_" );
       return( true );
     }
