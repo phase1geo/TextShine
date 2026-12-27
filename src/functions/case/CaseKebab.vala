@@ -19,10 +19,14 @@
 * Authored by: Trevor Williams <phase1geo@gmail.com>
 */
 
+using Gtk;
+
 public class CaseKebab : TextFunction {
 
   private static Regex _isl;
   private static Regex _isu;
+
+  private bool _upper = false;
 
   //-------------------------------------------------------------
   // Constructor
@@ -35,11 +39,36 @@ public class CaseKebab : TextFunction {
   }
 
   protected override string get_label0() {
-    return( _( "Kebab Case" ) );
+    return( _( "Kebab Case (%s)" ).printf( _upper ? _( "Uppercase" ) : _( "Lowercase" ) ) );
   }
 
   public override TextFunction copy( bool custom ) {
-    return( new CaseKebab( custom ) );
+    var fn = new CaseKebab( custom );
+    fn._upper = _upper;
+    return( fn );
+  }
+
+  public override bool matches( TextFunction function ) {
+    if( base.matches( function ) ) {
+      var fn = (CaseKebab)function;
+      return( fn._upper == _upper );
+    }
+    return( false );
+  }
+
+  public override bool settings_available() {
+    return( true );
+  }
+
+  //-------------------------------------------------------------
+  // Populates the given popover with the settings
+  public override void add_settings( Grid grid ) {
+
+    add_bool_setting( grid, 1, _( "Uppercase" ), _upper, (value) => {
+      _upper = value;
+      update_button_label();
+    });
+
   }
 
   //-------------------------------------------------------------
@@ -48,11 +77,12 @@ public class CaseKebab : TextFunction {
     string[] parts;
     string orig = original.down();
     if( CaseCamel.is_camel_case( original, out parts ) ) {
-      orig = string.joinv( " ", parts ).down();
+      orig = string.joinv( " ", parts );
     } else if( CaseSnake.is_snake_case( original, out parts ) ) {
       orig = string.joinv( " ", parts );
     }
-    return( orig.replace( " ", "-" ) );
+    orig = orig.replace( " ", "-" );
+    return( _upper ? orig.up() : orig.down() );
   }
 
   //-------------------------------------------------------------
@@ -66,6 +96,21 @@ public class CaseKebab : TextFunction {
       return( true );
     }
     return( false );
+  }
+
+  public override Xml.Node* save() {
+    Xml.Node* node = base.save();
+    node->set_prop( "uppercase", _upper.to_string() );
+    return( node );
+  }
+
+  public override void load( Xml.Node* node, TextFunctions functions, GlobalSettings settings ) {
+    base.load( node, functions, settings );
+    var u = node->get_prop( "uppercase" );
+    if( u != null ) {
+      _upper = bool.parse( u );
+    }
+    update_button_label();
   }
 
 }
