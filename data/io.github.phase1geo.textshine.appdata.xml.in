@@ -84,7 +84,7 @@
       <value key="x-appcenter-stripe">pk_live_51Ccoj4BJm4hDdHaF1YKGdyGLCLtShzElKsr4GM9hJDJAoZArcWrNHsjL9b8SBs01GQBYpakj0l1tYenVJOqke93300TULHWdph</value>
     </custom>
     <releases>
-      <release version="3.0.1" date="2026-12-29">
+      <release version="3.0.1" date="2026-12-28">
         <description>
           <p>New</p>
           <ul>
