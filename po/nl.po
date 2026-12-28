@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.textshine\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 22:05-0600\n"
+"POT-Creation-Date: 2026-12-28 16:52-0600\n"
 "PO-Revision-Date: 2024-02-20 14:26+0100\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: \n"
@@ -162,6 +162,22 @@ msgstr ""
 msgid "Camel Case"
 msgstr "KameelSchrijfwijze"
 
+#: src/functions/case/CaseKebab.vala:42
+#, c-format
+msgid "Kebab Case (%s)"
+msgstr ""
+
+#: src/functions/case/CaseKebab.vala:42 src/functions/case/CaseKebab.vala:67
+#: src/functions/case/CaseSnake.vala:42 src/functions/case/CaseSnake.vala:67
+#, fuzzy
+msgid "Uppercase"
+msgstr "Hoofdletters"
+
+#: src/functions/case/CaseKebab.vala:42 src/functions/case/CaseSnake.vala:42
+#, fuzzy
+msgid "Lowercase"
+msgstr "Kleine letters"
+
 #: src/functions/case/CaseLower.vala:31
 msgid "Lower Case"
 msgstr "Kleine letters"
@@ -174,8 +190,9 @@ msgstr "Willekeurige schrijfwijze"
 msgid "Sentence Case"
 msgstr "Zinsschrijfwijze"
 
-#: src/functions/case/CaseSnake.vala:36
-msgid "Snake Case"
+#: src/functions/case/CaseSnake.vala:42
+#, fuzzy, c-format
+msgid "Snake Case (%s)"
 msgstr "Slangschrijfwijze"
 
 #: src/functions/case/CaseTitle.vala:36

@@ -2,6 +2,7 @@ src/About.vala
 src/Application.vala
 src/Batcher.vala
 src/functions/case/CaseCamel.vala
+src/functions/case/CaseKebab.vala
 src/functions/case/CaseLower.vala
 src/functions/case/CaseRandom.vala
 src/functions/case/CaseSentence.vala

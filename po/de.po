@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.textshine\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 22:05-0600\n"
+"POT-Creation-Date: 2026-12-28 16:52-0600\n"
 "PO-Revision-Date: 2026-10-04 22:24+0200\n"
 "Last-Translator: Benjamin Weis <benjamin.weis@gmx.com>\n"
 "Language-Team: \n"
@@ -159,6 +159,22 @@ msgstr "Verzeichnis zum Konvertieren auswählen"
 msgid "Camel Case"
 msgstr "Binnenmajuskel"
 
+#: src/functions/case/CaseKebab.vala:42
+#, c-format
+msgid "Kebab Case (%s)"
+msgstr ""
+
+#: src/functions/case/CaseKebab.vala:42 src/functions/case/CaseKebab.vala:67
+#: src/functions/case/CaseSnake.vala:42 src/functions/case/CaseSnake.vala:67
+#, fuzzy
+msgid "Uppercase"
+msgstr "Großbuchstaben"
+
+#: src/functions/case/CaseKebab.vala:42 src/functions/case/CaseSnake.vala:42
+#, fuzzy
+msgid "Lowercase"
+msgstr "Kleinbuchstaben"
+
 #: src/functions/case/CaseLower.vala:31
 msgid "Lower Case"
 msgstr "Kleinbuchstaben"
@@ -171,8 +187,9 @@ msgstr "Zufällige Schreibung"
 msgid "Sentence Case"
 msgstr "Satzschreibung"
 
-#: src/functions/case/CaseSnake.vala:36
-msgid "Snake Case"
+#: src/functions/case/CaseSnake.vala:42
+#, fuzzy, c-format
+msgid "Snake Case (%s)"
 msgstr "Schlangenschreibung"
 
 #: src/functions/case/CaseTitle.vala:36

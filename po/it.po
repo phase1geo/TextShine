@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.textshine\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 22:05-0600\n"
+"POT-Creation-Date: 2026-12-28 16:52-0600\n"
 "PO-Revision-Date: 2021-04-25 13:50-0100\n"
 "Last-Translator: Albano Battistella <albano_battistella@hotmail.com>\n"
 "Language-Team: ITALIAN <LL@li.org>\n"
@@ -157,6 +157,22 @@ msgstr ""
 msgid "Camel Case"
 msgstr ""
 
+#: src/functions/case/CaseKebab.vala:42
+#, c-format
+msgid "Kebab Case (%s)"
+msgstr ""
+
+#: src/functions/case/CaseKebab.vala:42 src/functions/case/CaseKebab.vala:67
+#: src/functions/case/CaseSnake.vala:42 src/functions/case/CaseSnake.vala:67
+#, fuzzy
+msgid "Uppercase"
+msgstr "Lettere maiuscole"
+
+#: src/functions/case/CaseKebab.vala:42 src/functions/case/CaseSnake.vala:42
+#, fuzzy
+msgid "Lowercase"
+msgstr "Lettere Minuscolo"
+
 #: src/functions/case/CaseLower.vala:31
 msgid "Lower Case"
 msgstr "Lettere Minuscolo"
@@ -169,8 +185,9 @@ msgstr ""
 msgid "Sentence Case"
 msgstr ""
 
-#: src/functions/case/CaseSnake.vala:36
-msgid "Snake Case"
+#: src/functions/case/CaseSnake.vala:42
+#, c-format
+msgid "Snake Case (%s)"
 msgstr ""
 
 #: src/functions/case/CaseTitle.vala:36

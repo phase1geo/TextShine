@@ -84,6 +84,25 @@
       <value key="x-appcenter-stripe">pk_live_51Ccoj4BJm4hDdHaF1YKGdyGLCLtShzElKsr4GM9hJDJAoZArcWrNHsjL9b8SBs01GQBYpakj0l1tYenVJOqke93300TULHWdph</value>
     </custom>
     <releases>
+      <release version="3.0.1" date="2026-12-29">
+        <description>
+          <p>New</p>
+          <ul>
+            <li>Added Kebab case conversion action.</li>
+          </ul>
+          <p>Changes</p>
+          <ul>
+            <li>Updated German translation (thanks to @be-we).</li>
+            <li>Updated Flathub flatpak.</li>
+            <li>Added uppercase support in snake case action.</li>
+          </ul>
+          <p>Bug Fixes</p>
+          <ul>
+            <li>Fixed issue with spaces in camel case checking.</li>
+            <li>Fixed issue with using favorited custom actions.</li>
+          </ul>
+        </description>
+      </release>
       <release version="3.0.0" date="2026-09-27">
         <description>
           <p>New</p>
