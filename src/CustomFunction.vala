@@ -180,6 +180,7 @@ public class CustomFunction : TextFunction {
   //-------------------------------------------------------------
   // Loads the contents of this text function
   public override void load( Xml.Node* node, TextFunctions functions, GlobalSettings settings ) {
+    _functions.remove_range( 0, _functions.length );
     _label = node->get_prop( "label" );
     description = node->get_prop( "description" );
     for( Xml.Node* it=node->children; it!=null; it=it->next ) {
